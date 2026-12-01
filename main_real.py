@@ -529,11 +529,11 @@ async def main():
 
     start_btn = Button((WIDTH // 2 - 130, HEIGHT // 2 - 70, 260, 48), "Level Select", "ENTER", open_mission_select)
     forces_btn = Button((WIDTH // 2 - 130, HEIGHT // 2 - 10, 260, 48), "Force Selector", "F2", open_force_selector)
-    help_btn  = Button((WIDTH // 2 - 130, HEIGHT // 2 + 50, 260, 48), "Tutorial for Dummies", "F1", open_help)
+    help_btn  = Button((WIDTH // 2 - 130, HEIGHT // 2 + 50, 260, 48), "Tutorial", "F1", open_help)
     back_btn  = Button((WIDTH // 2 - 100, HEIGHT - 90, 200, 45), "Go Bacc", "ESC", back_to_menu)
 
     clip_launch_btn = Button((WIDTH // 2 + 40, HEIGHT - 130, 240, 46), "Edit Units", "", open_force_selector)
-    clip_quick_btn  = Button((WIDTH // 2 - 280, HEIGHT - 130, 240, 46), "Use what I used", "", deploy_selected_forces)
+    clip_quick_btn  = Button((WIDTH // 2 - 280, HEIGHT - 130, 240, 46), "Default", "", deploy_selected_forces)
     clip_back_btn   = Button((WIDTH // 2 - 80, HEIGHT - 75, 160, 36), "<< To Menu", "ESC", back_to_menu)
 
     end_orders_btn = Button((WIDTH // 2 + 120, 8, 195, 36), "START ACTION", "SPACE", start_action_phase)
@@ -547,7 +547,7 @@ async def main():
     ]
     combat_order_buttons = [ # None of these work lmao
         Button((WIDTH - 365, 672, 110, 36), "FIRE", "Z", lambda: set_current_order("Fire")),
-        Button((WIDTH - 245, 672, 110, 36), "AREA FIRE", "X", lambda: set_current_order("AreaFire")),
+        Button((WIDTH - 245, 672, 110, 36), "AREA FIRE", "X", lambda: set_current_order("Area Fire")),
         Button((WIDTH - 125, 672, 110, 36), "SMOKE", "G", lambda: set_current_order("Smoke")),
         Button((WIDTH - 365, 715, 110, 36), "CEASE FIRE", "C", lambda: set_current_order("Halt")),
         Button((WIDTH - 245, 715, 110, 36), "FLARE", "H", lambda: set_current_order("Flare")),
